@@ -4,13 +4,16 @@ import { ArrowLeft } from 'lucide-react'
 // K-Bridge Logo Component
 function KBridgeLogo({ className = "w-24 h-24" }: { className?: string }) {
   return (
-    <svg className={className} viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="100" cy="100" r="60" stroke="#2B6CB0" strokeWidth="4" fill="none"/>
-      <ellipse cx="100" cy="100" rx="60" ry="25" stroke="#2B6CB0" strokeWidth="3" fill="none"/>
-      <line x1="40" y1="100" x2="160" y2="100" stroke="#2B6CB0" strokeWidth="3"/>
-      <ellipse cx="100" cy="100" rx="25" ry="60" stroke="#2B6CB0" strokeWidth="3" fill="none"/>
-      <path d="M100 25 C145 25 175 55 175 100" stroke="#2B6CB0" strokeWidth="4" fill="none"/>
-      <polygon points="175,85 185,100 165,100" fill="#2B6CB0"/>
+    <svg className={className} viewBox="0 0 200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M100 15 C 45 15, 15 50, 15 100 C 15 150, 45 185, 100 185 C 155 185, 185 150, 185 100 C 185 55, 160 25, 120 18"
+        stroke="#2B6CB0" strokeWidth="6" fill="none" strokeLinecap="round"
+      />
+      <polygon points="118,5 135,22 115,25" fill="#2B6CB0"/>
+      <circle cx="100" cy="100" r="55" stroke="#2B6CB0" strokeWidth="5" fill="none"/>
+      <ellipse cx="100" cy="100" rx="55" ry="22" stroke="#2B6CB0" strokeWidth="4" fill="none"/>
+      <line x1="45" y1="100" x2="155" y2="100" stroke="#2B6CB0" strokeWidth="4"/>
+      <ellipse cx="100" cy="100" rx="22" ry="55" stroke="#2B6CB0" strokeWidth="4" fill="none"/>
     </svg>
   )
 }
