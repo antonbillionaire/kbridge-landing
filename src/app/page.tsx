@@ -74,7 +74,7 @@ export default function HomePage() {
               <div className="w-32 h-1 bg-kbridge-orange mb-8"></div>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
                 Your trusted partner for international trade, export/import of industrial goods
-                and equipment, and professional business consulting services.
+                and equipment, and innovative digital solutions.
                 Bridging opportunities between Korea and the world.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -107,7 +107,7 @@ export default function HomePage() {
             <div className="w-24 h-1 bg-kbridge-orange mx-auto mb-6"></div>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               K-Bridge Co. LTD (유한회사 케이브릿지) is a South Korean company specializing in
-              international trade and business consulting, helping companies navigate
+              international trade and digital solutions, helping businesses navigate
               global markets with expertise and reliability.
             </p>
           </div>
@@ -175,10 +175,10 @@ export default function HomePage() {
 
             <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow">
               <Handshake className="w-12 h-12 text-kbridge-blue mb-6" />
-              <h3 className="text-xl font-medium text-gray-900 mb-3">Business Consulting</h3>
+              <h3 className="text-xl font-medium text-gray-900 mb-3">Digital Solutions</h3>
               <p className="text-gray-600">
-                Expert consulting services for companies looking to enter Korean market
-                or expand internationally from Korea.
+                Innovative SaaS products including <a href="https://staffix.io" className="text-kbridge-blue hover:underline">Staffix</a> — AI-powered virtual employees
+                for business automation and customer communication.
               </p>
             </div>
 
@@ -368,7 +368,7 @@ export default function HomePage() {
                 To the World Through K-Bridge
               </p>
               <p className="text-sm text-gray-500">
-                International trade, export/import, and business consulting services.
+                International trade, export/import, and digital solutions.
               </p>
             </div>
 

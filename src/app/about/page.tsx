@@ -59,12 +59,12 @@ export default function AboutPage() {
               <div className="space-y-4 text-gray-600">
                 <p>
                   <strong className="text-gray-900">K-Bridge Co. LTD</strong> (유한회사 케이브릿지) is a
-                  registered South Korean company specializing in international trade and business consulting.
+                  registered South Korean company specializing in international trade and digital solutions.
                 </p>
                 <p>
                   Headquartered in the prestigious Posco Tower Songdo in Incheon, we serve as a bridge
                   connecting businesses across borders, facilitating trade in industrial goods and equipment,
-                  and providing expert consulting services.
+                  and developing innovative digital products including <a href="https://staffix.io" className="text-kbridge-blue hover:underline">Staffix</a> AI platform.
                 </p>
                 <p>
                   Our mission is encapsulated in our slogan: <em className="text-kbridge-blue">"To the World Through K-Bridge"</em> —

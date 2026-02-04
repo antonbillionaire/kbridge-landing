@@ -70,7 +70,7 @@ export default function TermsPage() {
             <ul className="list-disc pl-6 mb-4">
               <li>International trade facilitation (import/export)</li>
               <li>Industrial equipment and goods trading</li>
-              <li>Business consulting services</li>
+              <li>Digital solutions and SaaS products (including <a href="https://staffix.io" className="text-kbridge-blue hover:underline">Staffix</a> AI platform)</li>
               <li>Partner matching and market research</li>
               <li>Compliance and regulatory support</li>
             </ul>
@@ -108,7 +108,7 @@ export default function TermsPage() {
           <section className="mb-8">
             <h2 className="text-2xl font-medium text-gray-900 mb-4">6. Business Transactions</h2>
             <p>
-              All business transactions, including trade agreements, contracts, and consulting
+              All business transactions, including trade agreements, contracts, and service
               engagements, will be governed by separate written agreements that specify:
             </p>
             <ul className="list-disc pl-6 mb-4">

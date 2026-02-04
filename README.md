@@ -4,7 +4,7 @@ Official website for K-Bridge Co. LTD (유한회사 케이브릿지)
 
 ## About
 
-K-Bridge is a South Korean company specializing in international trade and business consulting, helping companies navigate global markets.
+K-Bridge is a South Korean company specializing in international trade and digital solutions, helping companies navigate global markets. Our digital products include [Staffix](https://staffix.io) — an AI-powered virtual employee platform.
 
 **Website:** https://kbridgekorea.com
 
